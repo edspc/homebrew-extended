@@ -3,8 +3,8 @@ class Semversioner < Formula
 
   desc "Semantic versioning management tool"
   homepage "https://github.com/raulgomis/semversioner"
-  url "https://files.pythonhosted.org/packages/22/6b/bbc7290e276aba022d1d383219d87a57854a7551c898fbae34736e013df3/semversioner-3.1.0.tar.gz"
-  sha256 "d3b620609d38967ac9a0a099226623aef4d5c421c513c5e3c189adb426e21ced"
+  url "https://files.pythonhosted.org/packages/44/7b/fe46c2a59394f43fad25d98ce36c05c8728422374e7df82a551b79fead05/semversioner-3.1.1.tar.gz"
+  sha256 "9b655e209df1bb0550e9cd3c148b25d24a494da3d37a553a4ad033d47dbbfe0c"
   license "MIT"
   head "https://github.com/raulgomis/semversioner.git", branch: "master"
 
@@ -33,8 +33,8 @@ class Semversioner < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
-    sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   def install
