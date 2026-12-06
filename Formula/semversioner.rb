@@ -10,9 +10,10 @@ class Semversioner < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/edspc/extended"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "793bbd41009153671b7599c10069f903283a230291293771b9755e5aea8984bf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "329b47ed055e6d82660121af2456204fa172e7556d2bb9e64b36e541dce1e46a"
-    sha256 cellar: :any,                 x86_64_linux:      "91a41759a5b96577899c5ca36bc8caf1058f82e9f5a249cf85c6586cb0fe82fb"
+    manifest_sha256 "364d41a92be4409bcb7c92dcdbfea3ef019e40ab04c19409eabd0d0884cf5b61"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "df75da5c13fd5b6785e433dbc83024281fb666a358a9c6193d89d9f37dbe88a3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "18afadced5f9dfa125e85c17187ecba01b09ec1e534ede82111623fec6dfaaa7"
+    sha256 cellar: :any,                 x86_64_linux:      "3829961dcc77472d0a369378d0748d51d1a7b741dfdcbd841c98142a3bb8caf8"
   end
 
   depends_on "python@3.14"
