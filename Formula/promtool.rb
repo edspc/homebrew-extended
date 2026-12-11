@@ -1,8 +1,8 @@
 class Promtool < Formula
   desc "Tooling for the Prometheus monitoring system"
   homepage "https://prometheus.io/docs/prometheus/latest/command-line/promtool/"
-  url "https://github.com/prometheus/prometheus/archive/refs/tags/v3.16.0.tar.gz"
-  sha256 "2709a3bd43f9d15e0cecfc33ab473d011e2a69ab29265b91398cc1b8561403c0"
+  url "https://github.com/prometheus/prometheus/archive/refs/tags/v3.17.0.tar.gz"
+  sha256 "a55fa2e4434299eea144768fa77a6eef0d3bda52db35927e5b2d48d9bf2383d1"
   license "Apache-2.0"
   head "https://github.com/prometheus/prometheus.git", branch: "main"
 
