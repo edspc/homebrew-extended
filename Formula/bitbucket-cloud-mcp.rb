@@ -13,10 +13,10 @@ class BitbucketCloudMcp < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/edspc/extended"
-    manifest_sha256 "5748c71ba3a074684a726bc446eccae732010293a64ff9d1051f2630bab18bee"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7c26bee846e6617d0c315de58f1009f8ca9deef9e5f96185d647804f8f697b91"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "081e46dc455295068099aa289132289d6c8217164e543a9473773e2a86c671f0"
-    sha256 cellar: :any,                 x86_64_linux:      "b8988f45ccfecabd573ae020e9b2e73e1c5631f2d08256d3575399d0c138386e"
+    manifest_sha256 "a3e7de9be073eaab1593df5beaac5860eb7a2b7e3995075639ebd647cf3fd08a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dae9c40c1c3bfa79c5f0df41213193c52071a08bdda9a00f82e9581d2bb82b52"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c24df8ae7b654ea78c546eca49996baf824afb71b8c1cccf2a8adb4b02e3650d"
+    sha256 cellar: :any,                 x86_64_linux:      "d0bcba1eb563eb465a9d642828b62a2bb303d7c8f05657c58a32a0beff5a0c89"
   end
 
   depends_on "go" => :build
