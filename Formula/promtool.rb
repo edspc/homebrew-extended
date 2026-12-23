@@ -16,9 +16,10 @@ class Promtool < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/edspc/extended"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b9c0da5cb4b57c427e123edf77da1e8009fe8758541f6adbdde7b16c08655b86"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3deba33129ad28b8267f0e4b8dde2f24517ea7a7484c5167e61e0120c16679a1"
-    sha256 cellar: :any,                 x86_64_linux:      "0a4aff389ba649f045efe00380cf64abbe4ef46014e4294509d94338e12a9975"
+    manifest_sha256 "afc0731d0779142b5e3a463780fc700e15101d71fba7b7e18e1b412b1d7c2c36"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0156c34e327f86d7aff325a4abe06717b95788506364f1f6403c74efc3f1b06f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a25ab779b74bb93322a1e281accca001381aaeb7aa5f24ff60096f57ac93acaf"
+    sha256 cellar: :any,                 x86_64_linux:      "ba96b40fe1277cbf52f98a8d614cef77c9196a143fa2cbcd88420eddc7f05bac"
   end
 
   depends_on "go" => :build
