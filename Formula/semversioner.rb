@@ -3,8 +3,8 @@ class Semversioner < Formula
 
   desc "Semantic versioning management tool"
   homepage "https://github.com/raulgomis/semversioner"
-  url "https://files.pythonhosted.org/packages/44/7b/fe46c2a59394f43fad25d98ce36c05c8728422374e7df82a551b79fead05/semversioner-3.1.1.tar.gz"
-  sha256 "9b655e209df1bb0550e9cd3c148b25d24a494da3d37a553a4ad033d47dbbfe0c"
+  url "https://files.pythonhosted.org/packages/fd/13/ee58d1b599036e92b3daa7fb19b05bc41ed553e03740340c2f6465e3b49d/semversioner-3.1.2.tar.gz"
+  sha256 "f315a8e1b81198ccee18ba467d2ace54c7194f57c8b2bd7d0569cd8577a62eb5"
   license "MIT"
   head "https://github.com/raulgomis/semversioner.git", branch: "master"
 
