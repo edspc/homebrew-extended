@@ -1,8 +1,8 @@
 class BitbucketCloudMcp < Formula
   desc "MCP server for Bitbucket Cloud"
   homepage "https://github.com/edspc/bitbucket-cloud-mcp"
-  url "https://github.com/edspc/bitbucket-cloud-mcp/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "9ea920fb79c516dfcfb1e9977713a15a7f4b8acedd7f69adf9714c3a70a129cb"
+  url "https://github.com/edspc/bitbucket-cloud-mcp/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "32301e0848db2e2bcdffe75e16965fa754c907435c75820c84a87a746a49b3ae"
   license "MIT"
   head "https://github.com/edspc/bitbucket-cloud-mcp.git", branch: "main"
 
